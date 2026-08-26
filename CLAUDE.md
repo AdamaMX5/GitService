@@ -1,10 +1,10 @@
 # GitService
 
 ## Architecture
-See @../../.claude/MSArchitecture/GitService.md für die eigene API dokumentation
-See @../../.claude/MSArchitecture/AuthService.md für AuthService details (JWT verification, GITCLIENT role).
-See @../../.claude/MSArchitecture/EmailService.md für EmailService details (Sende Nachfragen zum Issue-Ersteller).
-See @../../.claude/MSArchitecture/ExceptionService.md für ExceptionService details (Sende Fehlerfälle).
+See @./GitService.md für die eigene API dokumentation
+See @../AuthService/AuthService.md für AuthService details (JWT verification, GITCLIENT role).
+See @../EmailService/EmailService.md für EmailService details (Sende Nachfragen zum Issue-Ersteller).
+See @../ExceptionService/ExceptionService.md für ExceptionService details (Sende Fehlerfälle).
 
 ## Issue-Workflow
 
@@ -17,10 +17,6 @@ Statt `gh` wird `gts` genutzt (GitService CLI):
 
 Nach Abschluss eines Issues immer `gts issue close <number>` aufrufen.
 Falls Unklarheiten bestehen, zuerst `--type question` kommentieren und den Issue NICHT schließen.
-
-## Architecture
-
-See `GitService.md` for the full API documentation and architecture overview.
 
 ## Tech Stack
 
